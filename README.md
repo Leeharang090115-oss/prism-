@@ -3,7 +3,7 @@
 PRISM 확률과 통계 3권 분권(+별권 해설편) 문제집을 소개하는 정적 웹페이지입니다.
 순수 HTML / CSS / JS + 최적화 WebP 이미지 + 셀프호스팅 서브셋 폰트로만 구성되어, GitHub Pages에서 바로 서비스됩니다.
 
-- **공개 주소**: https://leeharang090115-oss.github.io/prism/
+- **공개 주소**: https://leeharang090115-oss.github.io/prism-/
 - **배포 방식**: `main` 브랜치 루트를 GitHub Pages로 배포 (`.nojekyll` 포함, Jekyll 빌드 없음)
 
 ## 폴더 구조
